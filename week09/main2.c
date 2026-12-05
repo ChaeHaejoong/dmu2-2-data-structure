@@ -1,3 +1,4 @@
+// 원형 큐
 #include <stdio.h>
 #define MAXSIZE 5
 

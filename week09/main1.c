@@ -1,3 +1,4 @@
+// 선형 큐
 #include <stdio.h>
 
 #define MAX_QUEUE_SIZE 10

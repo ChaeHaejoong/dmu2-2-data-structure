@@ -42,11 +42,11 @@ void reset_queue() {
     }
 }
 
-void Edge(vertex_pointer *graph, int Hu, int Iv) {
+void Edge(vertex_pointer *graph, int from, int to) {
     vertex_pointer temp = malloc(sizeof(struct vertex));
-    temp->vertex_num = Iv;
-    temp->link = graph[Hu]->link;
-    graph[Hu]->link = temp;
+    temp->vertex_num = to;
+    temp->link = graph[from]->link;
+    graph[from]->link = temp;
 }
 
 bool check_continue() {
@@ -122,8 +122,9 @@ int main(void) {
     dfs(1);
     printf("END\n\n");
 
-    printf("BFS 너비 우선 탐색");
     reset_queue();
+
+    printf("BFS 너비 우선 탐색");
     bfs(5);
     printf("END\n\n");
 
